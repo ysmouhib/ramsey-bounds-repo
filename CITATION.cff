@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "ramsey-bounds-repo: Pure-Kernel Lean 4 Proofs and Verified Certificates for Book, Diagonal, and Nearly Classical Ramsey Bounds"
+message: "If you use the Lean 4 proofs, certificates, or solvers from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/ramsey-bounds-repo"
+version: "1.0.1"
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - Ramsey theory
+  - book Ramsey numbers
+  - diagonal Ramsey numbers
+  - nearly classical Ramsey numbers
+  - Seidel switching
+  - two-graphs
+  - strongly regular graphs
+  - Paley graphs
+  - Lean 4
+  - formal verification
+abstract: >-
+  Pure-kernel Lean 4.35.0 formalizations (zero Mathlib, zero sorry, zero native_decide)
+  and 27 independently verified JSON certificates for exact off-diagonal book Ramsey
+  numbers R(B_20, B_22) = 85, R(B_21, B_23) = 89, R(B_22, B_24) = 93, R(B_11, B_11) = 46,
+  classical diagonal Ramsey lower bounds R(3,3) = 6 through R(9,9) >= 565,
+  R(K_4 - e, K_t) certificates up to R(K_4 - e, K_8) >= 36, and Seidel switching /
+  Godsil-McKay obstruction theorems.
