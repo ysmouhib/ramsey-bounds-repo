@@ -1,0 +1,6 @@
+name = "RamseyProofs"
+version = "1.0.0"
+defaultTargets = ["RamseyProofs"]
+
+[[lean_lib]]
+name = "RamseyProofs"

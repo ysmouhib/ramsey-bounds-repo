@@ -1,0 +1,7 @@
+numpy>=2.0
+python-sat>=1.8
+z3-solver>=4.12
+rich>=13.0
+PyYAML>=6.0
+pytest>=8.0
+hypothesis>=6.100

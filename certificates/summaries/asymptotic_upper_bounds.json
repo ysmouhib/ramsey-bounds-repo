@@ -1,0 +1,330 @@
+{
+  "crossover_gnnw_beats_pure_ES_k": 81,
+  "crossover_cgms_beats_pure_ES_k": null,
+  "asymptotic_crossovers": [
+    {
+      "k": 5,
+      "log2_ES_per_k": 1.22586,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 11.3074
+    },
+    {
+      "k": 6,
+      "log2_ES_per_k": 1.32955,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 11.9331
+    },
+    {
+      "k": 8,
+      "log2_ES_per_k": 1.4681,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 12.6471
+    },
+    {
+      "k": 10,
+      "log2_ES_per_k": 1.55693,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 12.8857
+    },
+    {
+      "k": 15,
+      "log2_ES_per_k": 1.68385,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 12.3611
+    },
+    {
+      "k": 20,
+      "log2_ES_per_k": 1.75204,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 11.1048
+    },
+    {
+      "k": 30,
+      "log2_ES_per_k": 1.82463,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 8.1784
+    },
+    {
+      "k": 50,
+      "log2_ES_per_k": 1.88726,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 3.7883
+    },
+    {
+      "k": 75,
+      "log2_ES_per_k": 1.92089,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 1.2835
+    },
+    {
+      "k": 100,
+      "log2_ES_per_k": 1.93858,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 0.4095
+    },
+    {
+      "k": 200,
+      "log2_ES_per_k": 1.96678,
+      "log2_GNNW_per_k": 1.9257,
+      "ratio_GNNW_over_ES": 0.0034
+    }
+  ],
+  "ds1_growth_table": [
+    {
+      "k": 3,
+      "lb": 6,
+      "ub": 6,
+      "es_ub": 6,
+      "ub_over_es": 1.0,
+      "ub_over_lb_gap": 1.0,
+      "lb_ratio_step": null,
+      "lb_root_k": 1.8171,
+      "ub_root_k": 1.8171,
+      "es_root_k": 1.8171,
+      "exact_1st_moment_lb": 4,
+      "exact_alteration_lb": 4,
+      "exact_lll_lb": 4,
+      "paley_gain_over_lll": 1.5,
+      "source": "P(5) / exact"
+    },
+    {
+      "k": 4,
+      "lb": 18,
+      "ub": 18,
+      "es_ub": 20,
+      "ub_over_es": 0.9,
+      "ub_over_lb_gap": 1.0,
+      "lb_ratio_step": 3.0,
+      "lb_root_k": 2.0598,
+      "ub_root_k": 2.0598,
+      "es_root_k": 2.1147,
+      "exact_1st_moment_lb": 7,
+      "exact_alteration_lb": 7,
+      "exact_lll_lb": 6,
+      "paley_gain_over_lll": 3.0,
+      "source": "P(17) / exact"
+    },
+    {
+      "k": 5,
+      "lb": 43,
+      "ub": 46,
+      "es_ub": 70,
+      "ub_over_es": 0.6571,
+      "ub_over_lb_gap": 1.07,
+      "lb_ratio_step": 2.389,
+      "lb_root_k": 2.1217,
+      "ub_root_k": 2.1506,
+      "es_root_k": 2.3389,
+      "exact_1st_moment_lb": 12,
+      "exact_alteration_lb": 12,
+      "exact_lll_lb": 10,
+      "paley_gain_over_lll": 4.3,
+      "source": "Exoo 1989 / Angeltveit-McKay 2024"
+    },
+    {
+      "k": 6,
+      "lb": 102,
+      "ub": 160,
+      "es_ub": 252,
+      "ub_over_es": 0.6349,
+      "ub_over_lb_gap": 1.569,
+      "lb_ratio_step": 2.372,
+      "lb_root_k": 2.1616,
+      "ub_root_k": 2.33,
+      "es_root_k": 2.5132,
+      "exact_1st_moment_lb": 18,
+      "exact_alteration_lb": 19,
+      "exact_lll_lb": 16,
+      "paley_gain_over_lll": 6.38,
+      "source": "Kalbfleisch 1966 P(101) / Angeltveit-McKay 2023"
+    },
+    {
+      "k": 7,
+      "lb": 205,
+      "ub": 540,
+      "es_ub": 924,
+      "ub_over_es": 0.5844,
+      "ub_over_lb_gap": 2.634,
+      "lb_ratio_step": 2.01,
+      "lb_root_k": 2.1392,
+      "ub_root_k": 2.4566,
+      "es_root_k": 2.6526,
+      "exact_1st_moment_lb": 28,
+      "exact_alteration_lb": 30,
+      "exact_lll_lb": 26,
+      "paley_gain_over_lll": 7.88,
+      "source": "Mathon 1987 T(P(101)) / DS1 Rev #18"
+    },
+    {
+      "k": 8,
+      "lb": 282,
+      "ub": 1518,
+      "es_ub": 3432,
+      "ub_over_es": 0.4423,
+      "ub_over_lb_gap": 5.383,
+      "lb_ratio_step": 1.376,
+      "lb_root_k": 2.0243,
+      "ub_root_k": 2.4984,
+      "es_root_k": 2.7666,
+      "exact_1st_moment_lb": 43,
+      "exact_alteration_lb": 48,
+      "exact_lll_lb": 42,
+      "paley_gain_over_lll": 6.71,
+      "source": "Burling-Reyner 1972 P(281) / DS1 Rev #18"
+    },
+    {
+      "k": 9,
+      "lb": 565,
+      "ub": 4956,
+      "es_ub": 12870,
+      "ub_over_es": 0.3851,
+      "ub_over_lb_gap": 8.772,
+      "lb_ratio_step": 2.004,
+      "lb_root_k": 2.022,
+      "ub_root_k": 2.5738,
+      "es_root_k": 2.8617,
+      "exact_1st_moment_lb": 66,
+      "exact_alteration_lb": 75,
+      "exact_lll_lb": 66,
+      "paley_gain_over_lll": 8.56,
+      "source": "Mathon 1987 T(P(281)) / DS1 Rev #18"
+    },
+    {
+      "k": 10,
+      "lb": 798,
+      "ub": 23556,
+      "es_ub": 48620,
+      "ub_over_es": 0.4845,
+      "ub_over_lb_gap": 29.519,
+      "lb_ratio_step": 1.412,
+      "lb_root_k": 1.9507,
+      "ub_root_k": 2.7366,
+      "es_root_k": 2.9423,
+      "exact_1st_moment_lb": 101,
+      "exact_alteration_lb": 117,
+      "exact_lll_lb": 105,
+      "paley_gain_over_lll": 7.6,
+      "source": "Mathon 1987 P(797) / DS1 Rev #18"
+    },
+    {
+      "k": 11,
+      "lb": 1597,
+      "ub": 86862,
+      "es_ub": 184756,
+      "ub_over_es": 0.4701,
+      "ub_over_lb_gap": 54.391,
+      "lb_ratio_step": 2.001,
+      "lb_root_k": 1.9553,
+      "ub_root_k": 2.8118,
+      "es_root_k": 3.0115,
+      "exact_1st_moment_lb": 153,
+      "exact_alteration_lb": 180,
+      "exact_lll_lb": 165,
+      "paley_gain_over_lll": 9.68,
+      "source": "Mathon 1987 T(P(797)) / ES recursion"
+    },
+    {
+      "k": 12,
+      "lb": 1638,
+      "ub": 326452,
+      "es_ub": 705432,
+      "ub_over_es": 0.4628,
+      "ub_over_lb_gap": 199.299,
+      "lb_ratio_step": 1.026,
+      "lb_root_k": 1.8529,
+      "ub_root_k": 2.8806,
+      "es_root_k": 3.0716,
+      "exact_1st_moment_lb": 232,
+      "exact_alteration_lb": 277,
+      "exact_lll_lb": 257,
+      "paley_gain_over_lll": 6.37,
+      "source": "DS1 / ES recursion"
+    }
+  ],
+  "book_step_empirical": [
+    {
+      "name": "P(17)",
+      "n": 17,
+      "max_red_book_size": 3,
+      "book_frac_vs_0.25": 0.1765,
+      "blue_density_inside_red_book": 1.0,
+      "blue_boost_above_0.5": 0.5,
+      "max_blue_deg_in_book": 2,
+      "max_red_deg_in_book": 0,
+      "three_step_frac_vs_0.125": 0.1176,
+      "effective_base_3step": 2.0408
+    },
+    {
+      "name": "G42_iso1",
+      "n": 42,
+      "max_red_book_size": 13,
+      "book_frac_vs_0.25": 0.3095,
+      "blue_density_inside_red_book": 0.6667,
+      "blue_boost_above_0.5": 0.1667,
+      "max_blue_deg_in_book": 8,
+      "max_red_deg_in_book": 4,
+      "three_step_frac_vs_0.125": 0.1905,
+      "effective_base_3step": 1.738
+    },
+    {
+      "name": "P(101)",
+      "n": 101,
+      "max_red_book_size": 24,
+      "book_frac_vs_0.25": 0.2376,
+      "blue_density_inside_red_book": 0.5435,
+      "blue_boost_above_0.5": 0.0435,
+      "max_blue_deg_in_book": 13,
+      "max_red_deg_in_book": 12,
+      "three_step_frac_vs_0.125": 0.1287,
+      "effective_base_3step": 1.9806
+    },
+    {
+      "name": "T(P(101))",
+      "n": 204,
+      "max_red_book_size": 50,
+      "book_frac_vs_0.25": 0.2451,
+      "blue_density_inside_red_book": 0.5102,
+      "blue_boost_above_0.5": 0.0102,
+      "max_blue_deg_in_book": 25,
+      "max_red_deg_in_book": 24,
+      "three_step_frac_vs_0.125": 0.1225,
+      "effective_base_3step": 2.0132
+    },
+    {
+      "name": "P(281)",
+      "n": 281,
+      "max_red_book_size": 69,
+      "book_frac_vs_0.25": 0.2456,
+      "blue_density_inside_red_book": 0.5141,
+      "blue_boost_above_0.5": 0.0141,
+      "max_blue_deg_in_book": 38,
+      "max_red_deg_in_book": 36,
+      "three_step_frac_vs_0.125": 0.1352,
+      "effective_base_3step": 1.9482
+    },
+    {
+      "name": "ER(101)",
+      "n": 101,
+      "max_red_book_size": 41,
+      "book_frac_vs_0.25": 0.4059,
+      "blue_density_inside_red_book": 0.5268,
+      "blue_boost_above_0.5": 0.0268,
+      "max_blue_deg_in_book": 28,
+      "max_red_deg_in_book": 26,
+      "three_step_frac_vs_0.125": 0.2772,
+      "effective_base_3step": 1.5336
+    },
+    {
+      "name": "ER(281)",
+      "n": 281,
+      "max_red_book_size": 96,
+      "book_frac_vs_0.25": 0.3416,
+      "blue_density_inside_red_book": 0.5061,
+      "blue_boost_above_0.5": 0.0061,
+      "max_blue_deg_in_book": 60,
+      "max_red_deg_in_book": 55,
+      "three_step_frac_vs_0.125": 0.2135,
+      "effective_base_3step": 1.6731
+    }
+  ]
+}

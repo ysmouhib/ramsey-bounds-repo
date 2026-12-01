@@ -1,0 +1,58 @@
+[
+  {
+    "cycle": 1,
+    "name": "GPU PTX Batched Tabu",
+    "throughput_evals_per_sec": 11696685.888153497,
+    "findings": [
+      "RTX 4060 PTX batch engine achieved 11.70M edge-delta evaluations/sec across 7 targets.",
+      "Harvested 1 verified witnesses/isomorphism classes during Cycle 1.",
+      "GPU PTX sharpened R(4,6) n=35 down to 18 conflicts."
+    ],
+    "adaptations_for_next_cycle": [
+      "Cycle 2 switches to isolated 10-worker CPU ProcessPoolExecutor after releasing CUDA context.",
+      "Enable WLOG cross-block shift anchoring in CEGAR-SAT to accelerate 2-block and 3-block UNSAT proofs.",
+      "Lift LNS-CEGAR-SAT patch time budget (0.5s -> 2.5s) and iteration cap (300 -> 3500) for low-conflict s=3 graphs."
+    ]
+  },
+  {
+    "cycle": 2,
+    "name": "Symmetry-Broken CEGAR-SAT & Deep LNS Repair",
+    "unsat_proved": 4,
+    "sat_found": 0,
+    "findings": [
+      "Symmetry-broken CEGAR-SAT certified 4/14 UNSAT and 0 SAT polycirculant classifications.",
+      "LNS + portfolio solved 0/4 open classical lower-bound probes."
+    ],
+    "adaptations_for_next_cycle": [
+      "Cycle 3 expands coverage beyond K_s to nearly classical R(K_4 - e, K_t) = R(J_4, K_t) in DS1 Section 3.",
+      "Enforce independent dual verification (bit-parallel + Cadical195 J_4 SAT oracle) on every J_4 witness."
+    ]
+  },
+  {
+    "cycle": 3,
+    "name": "Nearly Classical R(K_4 - e, K_t) Dual Engine",
+    "verified_benchmarks": 5,
+    "unsat_certificates": 6,
+    "findings": [
+      "Recovered and dual-verified 5/5 exact DS1 R(J_4, K_t) witnesses (t=3..7, up to R(J_4, K_7)=28).",
+      "Frontier R(J_4, K_8..K_9): 6 polycirculant UNSAT certificates, 0 frontier witnesses solved."
+    ],
+    "adaptations_for_next_cycle": [
+      "Synthesize Cycles 1-3 into offline 3-4 page PDF paper."
+    ]
+  },
+  {
+    "cycle": 4,
+    "name": "Elitist GPU Basin Escape & Pre-Encoded R(J_4, K_8)",
+    "throughput_evals_per_sec": 6975644.888511104,
+    "j4_k8_unsat": 1,
+    "j4_k8_sat": 1,
+    "findings": [
+      "Cycle 4 GPU elitist basin escape ran at 6.98M edge-evals/s on R(4,6) [n=34:6(3,3), n=35:15(13,2), n=36:25(15,10)].",
+      "Pre-encoded R(J_4, K_8) polycirculant CEGAR + seed-extension yielded 1 UNSAT theorems and 1 SAT witnesses across 6 probes."
+    ],
+    "adaptations_for_next_cycle": [
+      "Integrate Cycle 4 findings into 3-page publication PDF and verify every witness and unit test."
+    ]
+  }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 0,
+  "blocks": 1,
+  "group": [
+   22
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 0.74,
+  "vars": 3623
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 2,
+  "blocks": 2,
+  "group": [
+   10
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 0.93,
+  "vars": 14473
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 2,
+  "blocks": 1,
+  "group": [
+   20
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 2.7,
+  "vars": 10849
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 1,
+  "blocks": 1,
+  "group": [
+   21
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 0.71,
+  "vars": 7235
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 0,
+  "blocks": 2,
+  "group": [
+   11
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 8.36,
+  "vars": 7245
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 1,
+  "blocks": 3,
+  "group": [
+   7
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 12.41,
+  "vars": 14481
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 2,
+  "blocks": 4,
+  "group": [
+   5
+  ],
+  "n": 22,
+  "status": "UNSAT",
+  "elapsed_s": 492.98,
+  "vars": 21719
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 2,
+  "group": [
+   18
+  ],
+  "n": 37,
+  "status": "UNSAT",
+  "elapsed_s": 530.41,
+  "vars": 37730
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 3,
+  "group": [
+   12
+  ],
+  "n": 37,
+  "status": "UNSAT",
+  "elapsed_s": 1159.2,
+  "vars": 50313
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 0,
+  "blocks": 11,
+  "group": [
+   2
+  ],
+  "n": 22,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 1,
+  "blocks": 7,
+  "group": [
+   3
+  ],
+  "n": 22,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 4,
+  "t": 7,
+  "fixed": 2,
+  "blocks": 5,
+  "group": [
+   4
+  ],
+  "n": 22,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 4,
+  "group": [
+   9
+  ],
+  "n": 37,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 6,
+  "group": [
+   6
+  ],
+  "n": 37,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 9,
+  "group": [
+   4
+  ],
+  "n": 37,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ },
+ {
+  "s": 7,
+  "t": 11,
+  "fixed": 1,
+  "blocks": 12,
+  "group": [
+   3
+  ],
+  "n": 37,
+  "status": "TIMEOUT",
+  "elapsed_s": 1800.0
+ }
+]

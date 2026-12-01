@@ -1,0 +1,11 @@
+{
+  "w_red": 1.2368,
+  "w_deg": 1.5913,
+  "w_edge_conc": 0.1456,
+  "tabu_base": 12,
+  "tabu_jitter": 8,
+  "prep_move_prob": 0.0036,
+  "plateau_patience": 216,
+  "poly_warmup_frac": 0.2005,
+  "candidate_sample_size": 60
+}

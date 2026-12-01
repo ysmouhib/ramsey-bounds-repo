@@ -1,0 +1,55 @@
+{
+  "n": 6,
+  "red_edges": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "adj_r_hex": [
+    "0x14",
+    "0x28",
+    "0x11",
+    "0x22",
+    "0x5",
+    "0xa"
+  ],
+  "graph6": "EQhO",
+  "red_edge_count": 6,
+  "red_degrees": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "metadata": {
+    "graph_H": "K4-e",
+    "t": 3,
+    "n": 6,
+    "proves_lower_bound": 7,
+    "source": "j4_cegar_1x6",
+    "verified": true
+  }
+}

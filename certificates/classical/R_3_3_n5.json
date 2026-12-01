@@ -1,0 +1,49 @@
+{
+  "n": 5,
+  "red_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "adj_r_hex": [
+    "0x12",
+    "0x5",
+    "0xa",
+    "0x14",
+    "0x9"
+  ],
+  "graph6": "Dhc",
+  "red_edge_count": 5,
+  "red_degrees": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "metadata": {
+    "s": 3,
+    "t": 3,
+    "n": 5,
+    "proves_lower_bound": 6,
+    "source": "cegar_sat_1x5",
+    "verified": true
+  }
+}

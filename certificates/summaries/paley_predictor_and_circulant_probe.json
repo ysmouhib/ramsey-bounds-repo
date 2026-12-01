@@ -1,0 +1,240 @@
+{
+  "exact_eps_identity": {
+    "checked": 80,
+    "mismatches": 0,
+    "samples": [
+      {
+        "p": 5,
+        "x": 1,
+        "y": 1,
+        "cn_size": 0,
+        "e_cn": 0,
+        "k4_total": 0,
+        "red_dens_in_book": 0.0,
+        "blue_boost_in_book": 0.5
+      },
+      {
+        "p": 17,
+        "x": 1,
+        "y": 2,
+        "cn_size": 3,
+        "e_cn": 0,
+        "k4_total": 0,
+        "red_dens_in_book": 0.0,
+        "blue_boost_in_book": 0.5
+      },
+      {
+        "p": 37,
+        "x": 1,
+        "y": 3,
+        "cn_size": 8,
+        "e_cn": 10,
+        "k4_total": 555,
+        "red_dens_in_book": 0.35714,
+        "blue_boost_in_book": 0.14286
+      },
+      {
+        "p": 101,
+        "x": 1,
+        "y": 5,
+        "cn_size": 24,
+        "e_cn": 126,
+        "k4_total": 53025,
+        "red_dens_in_book": 0.45652,
+        "blue_boost_in_book": 0.04348
+      },
+      {
+        "p": 281,
+        "x": 5,
+        "y": 8,
+        "cn_size": 69,
+        "e_cn": 1140,
+        "k4_total": 3737300,
+        "red_dens_in_book": 0.48593,
+        "blue_boost_in_book": 0.01407
+      },
+      {
+        "p": 797,
+        "x": -11,
+        "y": 13,
+        "cn_size": 198,
+        "e_cn": 9660,
+        "k4_total": 255350830,
+        "red_dens_in_book": 0.49531,
+        "blue_boost_in_book": 0.00469
+      }
+    ]
+  },
+  "out_of_sample_predictor": {
+    "p_range": [
+      1301,
+      1900
+    ],
+    "low_phase": [
+      {
+        "p": 1321,
+        "x": 5,
+        "abs_phase": 0.1376,
+        "omega": 13,
+        "er_exp": 15.87,
+        "diff": -2.87
+      },
+      {
+        "p": 1453,
+        "x": -3,
+        "abs_phase": 0.0787,
+        "omega": 12,
+        "er_exp": 16.11,
+        "diff": -4.11
+      },
+      {
+        "p": 1493,
+        "x": -7,
+        "abs_phase": 0.1812,
+        "omega": 12,
+        "er_exp": 16.18,
+        "diff": -4.18
+      },
+      {
+        "p": 1601,
+        "x": 1,
+        "abs_phase": 0.025,
+        "omega": 13,
+        "er_exp": 16.35,
+        "diff": -3.35
+      },
+      {
+        "p": 1609,
+        "x": -3,
+        "abs_phase": 0.0748,
+        "omega": 13,
+        "er_exp": 16.36,
+        "diff": -3.36
+      },
+      {
+        "p": 1789,
+        "x": 5,
+        "abs_phase": 0.1182,
+        "omega": 13,
+        "er_exp": 16.63,
+        "diff": -3.63
+      }
+    ],
+    "high_phase": [
+      {
+        "p": 1373,
+        "x": 37,
+        "abs_phase": 0.9985,
+        "omega": 14,
+        "er_exp": 15.97,
+        "diff": -1.97
+      },
+      {
+        "p": 1433,
+        "x": 37,
+        "abs_phase": 0.9774,
+        "omega": 13,
+        "er_exp": 16.07,
+        "diff": -3.07
+      },
+      {
+        "p": 1481,
+        "x": -35,
+        "abs_phase": 0.9095,
+        "omega": 15,
+        "er_exp": 16.16,
+        "diff": -1.16
+      },
+      {
+        "p": 1621,
+        "x": -39,
+        "abs_phase": 0.9687,
+        "omega": 13,
+        "er_exp": 16.38,
+        "diff": -3.38
+      },
+      {
+        "p": 1697,
+        "x": 41,
+        "abs_phase": 0.9953,
+        "omega": 13,
+        "er_exp": 16.5,
+        "diff": -3.5
+      },
+      {
+        "p": 1777,
+        "x": -39,
+        "abs_phase": 0.9252,
+        "omega": 15,
+        "er_exp": 16.61,
+        "diff": -1.61
+      },
+      {
+        "p": 1877,
+        "x": 41,
+        "abs_phase": 0.9463,
+        "omega": 15,
+        "er_exp": 16.75,
+        "diff": -1.75
+      }
+    ],
+    "low_mean_diff": -3.583,
+    "high_mean_diff": -2.349,
+    "gap": 1.235
+  },
+  "circulant_probes": [
+    {
+      "k": 6,
+      "n": 101,
+      "best_thru_0": 0,
+      "red": 0,
+      "blue": 0,
+      "elapsed_s": 0.01,
+      "best_D": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        30,
+        31,
+        33,
+        36,
+        37,
+        43,
+        45,
+        47,
+        49
+      ]
+    },
+    {
+      "k": 6,
+      "n": 102,
+      "best_thru_0": 2000,
+      "red": 0,
+      "blue": 2000,
+      "elapsed_s": 13.21,
+      "best_D": null
+    },
+    {
+      "k": 6,
+      "n": 103,
+      "best_thru_0": 2000,
+      "red": 0,
+      "blue": 2000,
+      "elapsed_s": 13.61,
+      "best_D": null
+    }
+  ]
+}

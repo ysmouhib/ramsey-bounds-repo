@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ramsey-bounds-repo"
+version = "1.0.0"
+description = "Machine-checked Lean 4 proofs, verified certificates, and GPU PTX / SAT solvers for new exact book Ramsey numbers and small classical Ramsey bounds"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "python-sat>=1.8.dev13",
+    "z3-solver>=4.12",
+    "rich>=13.7",
+    "pyyaml>=6.0",
+    "pytest>=8.0",
+    "hypothesis>=6.100",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ramsey_lab*"]

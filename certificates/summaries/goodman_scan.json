@@ -1,0 +1,5936 @@
+[
+ {
+  "m": 2,
+  "n": 2,
+  "counting_UB": 10,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    4
+   ],
+   "srg": [
+    9,
+    4,
+    1,
+    2
+   ],
+   "srg_feasible": true,
+   "why": "eigenvalues 1,-2 multiplicities 4,4"
+  }
+ },
+ {
+  "m": 2,
+  "n": 3,
+  "counting_UB": 12,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    5
+   ],
+   "srg": [
+    11,
+    5,
+    1,
+    3
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 11
+ },
+ {
+  "m": 2,
+  "n": 4,
+  "counting_UB": 14,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    6
+   ],
+   "srg": [
+    13,
+    6,
+    1,
+    4
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 13
+ },
+ {
+  "m": 2,
+  "n": 5,
+  "counting_UB": 16,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    6,
+    7
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 2,
+  "n": 6,
+  "counting_UB": 18,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 17,
+   "argmax": [
+    7
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 7,
+  "counting_UB": 20,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 38,
+   "argmax": [
+    8
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 8,
+  "counting_UB": 22,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 63,
+   "argmax": [
+    9
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 9,
+  "counting_UB": 24,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 92,
+   "argmax": [
+    10
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 10,
+  "counting_UB": 26,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 125,
+   "argmax": [
+    11
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 11,
+  "counting_UB": 29,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    12
+   ],
+   "srg": [
+    28,
+    12,
+    1,
+    8
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 28
+ },
+ {
+  "m": 2,
+  "n": 12,
+  "counting_UB": 31,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 30,
+   "argmax": [
+    13
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 13,
+  "counting_UB": 33,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 64,
+   "argmax": [
+    14
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 14,
+  "counting_UB": 35,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 102,
+   "argmax": [
+    14,
+    15
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 15,
+  "counting_UB": 37,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 180,
+   "argmax": [
+    15
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 16,
+  "counting_UB": 39,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 266,
+   "argmax": [
+    16
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 17,
+  "counting_UB": 41,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 360,
+   "argmax": [
+    17
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 18,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    18
+   ],
+   "srg": [
+    43,
+    18,
+    1,
+    12
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 43
+ },
+ {
+  "m": 2,
+  "n": 19,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 90,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 20,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 188,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 21,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 294,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 22,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 408,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 23,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 530,
+   "argmax": [
+    22,
+    23
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 24,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 715,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 25,
+  "counting_UB": 59,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 58,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 26,
+  "counting_UB": 61,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 180,
+   "argmax": [
+    25,
+    26
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 27,
+  "counting_UB": 63,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 372,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 28,
+  "counting_UB": 65,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 576,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 29,
+  "counting_UB": 67,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 792,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 2,
+  "n": 30,
+  "counting_UB": 69,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1020,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 3,
+  "counting_UB": 14,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    6
+   ],
+   "srg": [
+    13,
+    6,
+    2,
+    3
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 3,
+  "n": 4,
+  "counting_UB": 16,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    7
+   ],
+   "srg": [
+    15,
+    7,
+    2,
+    4
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=35/4, g=21/4"
+  },
+  "improved_UB": 15
+ },
+ {
+  "m": 3,
+  "n": 5,
+  "counting_UB": 18,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    8
+   ],
+   "srg": [
+    17,
+    8,
+    2,
+    5
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 17
+ },
+ {
+  "m": 3,
+  "n": 6,
+  "counting_UB": 20,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    8,
+    9
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 3,
+  "n": 7,
+  "counting_UB": 22,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 21,
+   "argmax": [
+    9
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 8,
+  "counting_UB": 24,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 46,
+   "argmax": [
+    10
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 9,
+  "counting_UB": 26,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 75,
+   "argmax": [
+    11
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 10,
+  "counting_UB": 28,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 108,
+   "argmax": [
+    12
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 11,
+  "counting_UB": 30,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 145,
+   "argmax": [
+    13
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 12,
+  "counting_UB": 32,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 186,
+   "argmax": [
+    13,
+    14
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 13,
+  "counting_UB": 35,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    15
+   ],
+   "srg": [
+    34,
+    15,
+    2,
+    10
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 34
+ },
+ {
+  "m": 3,
+  "n": 14,
+  "counting_UB": 37,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 36,
+   "argmax": [
+    16
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 15,
+  "counting_UB": 39,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 76,
+   "argmax": [
+    16,
+    17
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 16,
+  "counting_UB": 41,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 160,
+   "argmax": [
+    17
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 17,
+  "counting_UB": 43,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 252,
+   "argmax": [
+    18
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 18,
+  "counting_UB": 45,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 352,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 19,
+  "counting_UB": 47,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 460,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 20,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    21
+   ],
+   "srg": [
+    49,
+    21,
+    2,
+    14
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 49
+ },
+ {
+  "m": 3,
+  "n": 21,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 102,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 22,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 212,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 23,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 330,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 24,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 456,
+   "argmax": [
+    24,
+    25
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 25,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 649,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 26,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 854,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 27,
+  "counting_UB": 65,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    27,
+    28
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 3,
+  "n": 28,
+  "counting_UB": 67,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 198,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 29,
+  "counting_UB": 69,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 408,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 3,
+  "n": 30,
+  "counting_UB": 71,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 630,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 4,
+  "counting_UB": 18,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    8
+   ],
+   "srg": [
+    17,
+    8,
+    3,
+    4
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 4,
+  "n": 5,
+  "counting_UB": 20,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    9
+   ],
+   "srg": [
+    19,
+    9,
+    3,
+    5
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 19
+ },
+ {
+  "m": 4,
+  "n": 6,
+  "counting_UB": 22,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    10
+   ],
+   "srg": [
+    21,
+    10,
+    3,
+    6
+   ],
+   "srg_feasible": true,
+   "why": "eigenvalues 1,-4 multiplicities 14,6"
+  }
+ },
+ {
+  "m": 4,
+  "n": 7,
+  "counting_UB": 24,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    10,
+    11
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 4,
+  "n": 8,
+  "counting_UB": 26,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 25,
+   "argmax": [
+    11
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 9,
+  "counting_UB": 28,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 54,
+   "argmax": [
+    12
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 10,
+  "counting_UB": 30,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 87,
+   "argmax": [
+    13
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 11,
+  "counting_UB": 32,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 124,
+   "argmax": [
+    14
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 12,
+  "counting_UB": 34,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 165,
+   "argmax": [
+    15
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 13,
+  "counting_UB": 36,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 210,
+   "argmax": [
+    15,
+    16
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 14,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 296,
+   "argmax": [
+    16
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 15,
+  "counting_UB": 41,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    18
+   ],
+   "srg": [
+    40,
+    18,
+    3,
+    12
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 40
+ },
+ {
+  "m": 4,
+  "n": 16,
+  "counting_UB": 43,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 42,
+   "argmax": [
+    18,
+    19
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 17,
+  "counting_UB": 45,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 132,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 18,
+  "counting_UB": 47,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 230,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 19,
+  "counting_UB": 49,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 336,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 20,
+  "counting_UB": 51,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 450,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 21,
+  "counting_UB": 53,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 572,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 22,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    24
+   ],
+   "srg": [
+    55,
+    24,
+    3,
+    16
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 55
+ },
+ {
+  "m": 4,
+  "n": 23,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 114,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 24,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 236,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 25,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 366,
+   "argmax": [
+    26,
+    27
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 26,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 567,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 27,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 780,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 28,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1005,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 4,
+  "n": 29,
+  "counting_UB": 71,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30
+   ],
+   "srg": [
+    70,
+    30,
+    3,
+    20
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 70
+ },
+ {
+  "m": 4,
+  "n": 30,
+  "counting_UB": 73,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 216,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 5,
+  "counting_UB": 22,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    10
+   ],
+   "srg": [
+    21,
+    10,
+    4,
+    5
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 21
+ },
+ {
+  "m": 5,
+  "n": 6,
+  "counting_UB": 24,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    11
+   ],
+   "srg": [
+    23,
+    11,
+    4,
+    6
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 23
+ },
+ {
+  "m": 5,
+  "n": 7,
+  "counting_UB": 26,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    12
+   ],
+   "srg": [
+    25,
+    12,
+    4,
+    7
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 25
+ },
+ {
+  "m": 5,
+  "n": 8,
+  "counting_UB": 28,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    12,
+    13
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 5,
+  "n": 9,
+  "counting_UB": 30,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 29,
+   "argmax": [
+    13
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 10,
+  "counting_UB": 32,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 62,
+   "argmax": [
+    14
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 11,
+  "counting_UB": 34,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 99,
+   "argmax": [
+    15
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 12,
+  "counting_UB": 36,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 140,
+   "argmax": [
+    16
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 13,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 185,
+   "argmax": [
+    17
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 14,
+  "counting_UB": 40,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 234,
+   "argmax": [
+    17,
+    18
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 15,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 328,
+   "argmax": [
+    18
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 16,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 430,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 17,
+  "counting_UB": 47,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    20,
+    21
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 5,
+  "n": 18,
+  "counting_UB": 49,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 96,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 19,
+  "counting_UB": 51,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 200,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 20,
+  "counting_UB": 53,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 312,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 21,
+  "counting_UB": 55,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 432,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 22,
+  "counting_UB": 57,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 560,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 23,
+  "counting_UB": 59,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 696,
+   "argmax": [
+    25,
+    26
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 24,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    27
+   ],
+   "srg": [
+    61,
+    27,
+    4,
+    18
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 61
+ },
+ {
+  "m": 5,
+  "n": 25,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 126,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 26,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 260,
+   "argmax": [
+    28,
+    29
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 27,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 469,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 28,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 690,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 29,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 923,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 5,
+  "n": 30,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1168,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 6,
+  "counting_UB": 26,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    12
+   ],
+   "srg": [
+    25,
+    12,
+    5,
+    6
+   ],
+   "srg_feasible": true,
+   "why": "eigenvalues 2,-3 multiplicities 12,12"
+  }
+ },
+ {
+  "m": 6,
+  "n": 7,
+  "counting_UB": 28,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    13
+   ],
+   "srg": [
+    27,
+    13,
+    5,
+    7
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 27
+ },
+ {
+  "m": 6,
+  "n": 8,
+  "counting_UB": 30,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    14
+   ],
+   "srg": [
+    29,
+    14,
+    5,
+    8
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 29
+ },
+ {
+  "m": 6,
+  "n": 9,
+  "counting_UB": 32,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    14,
+    15
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 6,
+  "n": 10,
+  "counting_UB": 34,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 33,
+   "argmax": [
+    15
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 11,
+  "counting_UB": 36,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 70,
+   "argmax": [
+    16
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 12,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 111,
+   "argmax": [
+    17
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 13,
+  "counting_UB": 40,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 156,
+   "argmax": [
+    18
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 14,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 205,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 15,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 258,
+   "argmax": [
+    19,
+    20
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 16,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 360,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 17,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 470,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 18,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 588,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 19,
+  "counting_UB": 53,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 52,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 20,
+  "counting_UB": 55,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 162,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 21,
+  "counting_UB": 57,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 280,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 22,
+  "counting_UB": 59,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 406,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 23,
+  "counting_UB": 61,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 540,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 24,
+  "counting_UB": 63,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 682,
+   "argmax": [
+    27,
+    28
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 25,
+  "counting_UB": 65,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 896,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 26,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30
+   ],
+   "srg": [
+    67,
+    30,
+    5,
+    20
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 67
+ },
+ {
+  "m": 6,
+  "n": 27,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 138,
+   "argmax": [
+    30,
+    31
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 28,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 355,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 29,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 584,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 6,
+  "n": 30,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 825,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 7,
+  "counting_UB": 30,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    14
+   ],
+   "srg": [
+    29,
+    14,
+    6,
+    7
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 7,
+  "n": 8,
+  "counting_UB": 32,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    15
+   ],
+   "srg": [
+    31,
+    15,
+    6,
+    8
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 31
+ },
+ {
+  "m": 7,
+  "n": 9,
+  "counting_UB": 34,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    16
+   ],
+   "srg": [
+    33,
+    16,
+    6,
+    9
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 33
+ },
+ {
+  "m": 7,
+  "n": 10,
+  "counting_UB": 36,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    16,
+    17
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 7,
+  "n": 11,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 37,
+   "argmax": [
+    17
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 12,
+  "counting_UB": 40,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 78,
+   "argmax": [
+    18
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 13,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 123,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 14,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 172,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 15,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 225,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 16,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 282,
+   "argmax": [
+    21,
+    22
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 17,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 392,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 18,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 510,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 19,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 636,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 20,
+  "counting_UB": 57,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    25
+   ],
+   "srg": [
+    56,
+    25,
+    6,
+    15
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=525/11, g=80/11"
+  },
+  "improved_UB": 56
+ },
+ {
+  "m": 7,
+  "n": 21,
+  "counting_UB": 59,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 116,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 22,
+  "counting_UB": 61,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 240,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 23,
+  "counting_UB": 63,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 372,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 24,
+  "counting_UB": 65,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 512,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 25,
+  "counting_UB": 67,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 660,
+   "argmax": [
+    29,
+    30
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 26,
+  "counting_UB": 69,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 884,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 27,
+  "counting_UB": 71,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1120,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 28,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    32,
+    33
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 7,
+  "n": 29,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 225,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 7,
+  "n": 30,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 462,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 8,
+  "counting_UB": 34,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    16
+   ],
+   "srg": [
+    33,
+    16,
+    7,
+    8
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 33
+ },
+ {
+  "m": 8,
+  "n": 9,
+  "counting_UB": 36,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    17
+   ],
+   "srg": [
+    35,
+    17,
+    7,
+    9
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=119/6, g=85/6"
+  },
+  "improved_UB": 35
+ },
+ {
+  "m": 8,
+  "n": 10,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    18
+   ],
+   "srg": [
+    37,
+    18,
+    7,
+    10
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 37
+ },
+ {
+  "m": 8,
+  "n": 11,
+  "counting_UB": 40,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    18,
+    19
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 8,
+  "n": 12,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 41,
+   "argmax": [
+    19
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 13,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 86,
+   "argmax": [
+    20
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 14,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 135,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 15,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 188,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 16,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 245,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 17,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 306,
+   "argmax": [
+    23,
+    24
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 18,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 424,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 19,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 550,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 20,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 684,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 21,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 826,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 22,
+  "counting_UB": 63,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 62,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 23,
+  "counting_UB": 65,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 192,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 24,
+  "counting_UB": 67,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 330,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 25,
+  "counting_UB": 69,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 476,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 26,
+  "counting_UB": 71,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 630,
+   "argmax": [
+    31,
+    32
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 27,
+  "counting_UB": 73,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 864,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 28,
+  "counting_UB": 75,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1110,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 29,
+  "counting_UB": 77,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1368,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 8,
+  "n": 30,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 79,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 9,
+  "counting_UB": 38,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    18
+   ],
+   "srg": [
+    37,
+    18,
+    8,
+    9
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 9,
+  "n": 10,
+  "counting_UB": 40,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    19
+   ],
+   "srg": [
+    39,
+    19,
+    8,
+    10
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 39
+ },
+ {
+  "m": 9,
+  "n": 11,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    20
+   ],
+   "srg": [
+    41,
+    20,
+    8,
+    11
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 41
+ },
+ {
+  "m": 9,
+  "n": 12,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    20,
+    21
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 9,
+  "n": 13,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 45,
+   "argmax": [
+    21
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 14,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 94,
+   "argmax": [
+    22
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 15,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 147,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 16,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 204,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 17,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 265,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 18,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 330,
+   "argmax": [
+    25,
+    26
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 19,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 456,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 20,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 590,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 21,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 732,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 22,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 882,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 23,
+  "counting_UB": 67,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30
+   ],
+   "srg": [
+    66,
+    30,
+    8,
+    18
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 66
+ },
+ {
+  "m": 9,
+  "n": 24,
+  "counting_UB": 69,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 136,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 25,
+  "counting_UB": 71,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 280,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 26,
+  "counting_UB": 73,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 432,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 27,
+  "counting_UB": 75,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 592,
+   "argmax": [
+    33,
+    34
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 28,
+  "counting_UB": 77,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 836,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 29,
+  "counting_UB": 79,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1092,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 9,
+  "n": 30,
+  "counting_UB": 81,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1360,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 10,
+  "counting_UB": 42,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    20
+   ],
+   "srg": [
+    41,
+    20,
+    9,
+    10
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 10,
+  "n": 11,
+  "counting_UB": 44,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    21
+   ],
+   "srg": [
+    43,
+    21,
+    9,
+    11
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 43
+ },
+ {
+  "m": 10,
+  "n": 12,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    22
+   ],
+   "srg": [
+    45,
+    22,
+    9,
+    12
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=198/7, g=110/7"
+  },
+  "improved_UB": 45
+ },
+ {
+  "m": 10,
+  "n": 13,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    22,
+    23
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 10,
+  "n": 14,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 49,
+   "argmax": [
+    23
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 15,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 102,
+   "argmax": [
+    24
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 16,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 159,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 17,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 220,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 18,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 285,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 19,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 354,
+   "argmax": [
+    27,
+    28
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 20,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 488,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 21,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 630,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 22,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 780,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 23,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 938,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 24,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1104,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 25,
+  "counting_UB": 73,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 72,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 26,
+  "counting_UB": 75,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 222,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 27,
+  "counting_UB": 77,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 380,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 28,
+  "counting_UB": 79,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 546,
+   "argmax": [
+    35,
+    36
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 29,
+  "counting_UB": 81,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 800,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 10,
+  "n": 30,
+  "counting_UB": 83,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1066,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 11,
+  "counting_UB": 46,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    22
+   ],
+   "srg": [
+    45,
+    22,
+    10,
+    11
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 11,
+  "n": 12,
+  "counting_UB": 48,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    23
+   ],
+   "srg": [
+    47,
+    23,
+    10,
+    12
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 47
+ },
+ {
+  "m": 11,
+  "n": 13,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    24
+   ],
+   "srg": [
+    49,
+    24,
+    10,
+    13
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 49
+ },
+ {
+  "m": 11,
+  "n": 14,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    24,
+    25
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 11,
+  "n": 15,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 53,
+   "argmax": [
+    25
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 16,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 110,
+   "argmax": [
+    26
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 17,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 171,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 18,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 236,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 19,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 305,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 20,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 378,
+   "argmax": [
+    29,
+    30
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 21,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 520,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 22,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 670,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 23,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 828,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 24,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 994,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 25,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1168,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 26,
+  "counting_UB": 77,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    35
+   ],
+   "srg": [
+    76,
+    35,
+    10,
+    21
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 76
+ },
+ {
+  "m": 11,
+  "n": 27,
+  "counting_UB": 79,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 156,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 28,
+  "counting_UB": 81,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 320,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 29,
+  "counting_UB": 83,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 492,
+   "argmax": [
+    37,
+    38
+   ]
+  }
+ },
+ {
+  "m": 11,
+  "n": 30,
+  "counting_UB": 85,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 756,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 12,
+  "counting_UB": 50,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    24
+   ],
+   "srg": [
+    49,
+    24,
+    11,
+    12
+   ],
+   "srg_feasible": true,
+   "why": "eigenvalues 3,-4 multiplicities 24,24"
+  }
+ },
+ {
+  "m": 12,
+  "n": 13,
+  "counting_UB": 52,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    25
+   ],
+   "srg": [
+    51,
+    25,
+    11,
+    13
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 51
+ },
+ {
+  "m": 12,
+  "n": 14,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    26
+   ],
+   "srg": [
+    53,
+    26,
+    11,
+    14
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 53
+ },
+ {
+  "m": 12,
+  "n": 15,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    26,
+    27
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 12,
+  "n": 16,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 57,
+   "argmax": [
+    27
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 17,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 118,
+   "argmax": [
+    28
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 18,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 183,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 19,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 252,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 20,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 325,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 21,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 402,
+   "argmax": [
+    31,
+    32
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 22,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 552,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 23,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 710,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 24,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 876,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 25,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1050,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 26,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1232,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 27,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1422,
+   "argmax": [
+    36,
+    37
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 28,
+  "counting_UB": 83,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 82,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 29,
+  "counting_UB": 85,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 252,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 12,
+  "n": 30,
+  "counting_UB": 87,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 430,
+   "argmax": [
+    39,
+    40
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 13,
+  "counting_UB": 54,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    26
+   ],
+   "srg": [
+    53,
+    26,
+    12,
+    13
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 13,
+  "n": 14,
+  "counting_UB": 56,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    27
+   ],
+   "srg": [
+    55,
+    27,
+    12,
+    14
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 55
+ },
+ {
+  "m": 13,
+  "n": 15,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    28
+   ],
+   "srg": [
+    57,
+    28,
+    12,
+    15
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 57
+ },
+ {
+  "m": 13,
+  "n": 16,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    28,
+    29
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 13,
+  "n": 17,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 61,
+   "argmax": [
+    29
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 18,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 126,
+   "argmax": [
+    30
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 19,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 195,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 20,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 268,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 21,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 345,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 22,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 426,
+   "argmax": [
+    33,
+    34
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 23,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 584,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 24,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 750,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 25,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 924,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 26,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1106,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 27,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1296,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 28,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1494,
+   "argmax": [
+    38,
+    39
+   ]
+  }
+ },
+ {
+  "m": 13,
+  "n": 29,
+  "counting_UB": 87,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    40
+   ],
+   "srg": [
+    86,
+    40,
+    12,
+    24
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 86
+ },
+ {
+  "m": 13,
+  "n": 30,
+  "counting_UB": 89,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 176,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 14,
+  "counting_UB": 58,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    28
+   ],
+   "srg": [
+    57,
+    28,
+    13,
+    14
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 57
+ },
+ {
+  "m": 14,
+  "n": 15,
+  "counting_UB": 60,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    29
+   ],
+   "srg": [
+    59,
+    29,
+    13,
+    15
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 59
+ },
+ {
+  "m": 14,
+  "n": 16,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30
+   ],
+   "srg": [
+    61,
+    30,
+    13,
+    16
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 61
+ },
+ {
+  "m": 14,
+  "n": 17,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30,
+    31
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 14,
+  "n": 18,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 65,
+   "argmax": [
+    31
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 19,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 134,
+   "argmax": [
+    32
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 20,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 207,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 21,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 284,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 22,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 365,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 23,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 450,
+   "argmax": [
+    35,
+    36
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 24,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 616,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 25,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 790,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 26,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 972,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 27,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1162,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 28,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1360,
+   "argmax": [
+    40
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 29,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1566,
+   "argmax": [
+    40,
+    41
+   ]
+  }
+ },
+ {
+  "m": 14,
+  "n": 30,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1869,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 15,
+  "counting_UB": 62,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    30
+   ],
+   "srg": [
+    61,
+    30,
+    14,
+    15
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 15,
+  "n": 16,
+  "counting_UB": 64,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    31
+   ],
+   "srg": [
+    63,
+    31,
+    14,
+    16
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=279/8, g=217/8"
+  },
+  "improved_UB": 63
+ },
+ {
+  "m": 15,
+  "n": 17,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    32
+   ],
+   "srg": [
+    65,
+    32,
+    14,
+    17
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 65
+ },
+ {
+  "m": 15,
+  "n": 18,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    32,
+    33
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 15,
+  "n": 19,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 69,
+   "argmax": [
+    33
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 20,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 142,
+   "argmax": [
+    34
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 21,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 219,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 22,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 300,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 23,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 385,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 24,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 474,
+   "argmax": [
+    37,
+    38
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 25,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 648,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 26,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 830,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 27,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1020,
+   "argmax": [
+    40
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 28,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1218,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 29,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1424,
+   "argmax": [
+    42
+   ]
+  }
+ },
+ {
+  "m": 15,
+  "n": 30,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1638,
+   "argmax": [
+    42,
+    43
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 16,
+  "counting_UB": 66,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    32
+   ],
+   "srg": [
+    65,
+    32,
+    15,
+    16
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 16,
+  "n": 17,
+  "counting_UB": 68,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    33
+   ],
+   "srg": [
+    67,
+    33,
+    15,
+    17
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 67
+ },
+ {
+  "m": 16,
+  "n": 18,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    34
+   ],
+   "srg": [
+    69,
+    34,
+    15,
+    18
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 69
+ },
+ {
+  "m": 16,
+  "n": 19,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    34,
+    35
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 16,
+  "n": 20,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 73,
+   "argmax": [
+    35
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 21,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 150,
+   "argmax": [
+    36
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 22,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 231,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 23,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 316,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 24,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 405,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 25,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 498,
+   "argmax": [
+    39,
+    40
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 26,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 680,
+   "argmax": [
+    40
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 27,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 870,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 28,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1068,
+   "argmax": [
+    42
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 29,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1274,
+   "argmax": [
+    43
+   ]
+  }
+ },
+ {
+  "m": 16,
+  "n": 30,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1488,
+   "argmax": [
+    44
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 17,
+  "counting_UB": 70,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    34
+   ],
+   "srg": [
+    69,
+    34,
+    16,
+    17
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 69
+ },
+ {
+  "m": 17,
+  "n": 18,
+  "counting_UB": 72,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    35
+   ],
+   "srg": [
+    71,
+    35,
+    16,
+    18
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 71
+ },
+ {
+  "m": 17,
+  "n": 19,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    36
+   ],
+   "srg": [
+    73,
+    36,
+    16,
+    19
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 73
+ },
+ {
+  "m": 17,
+  "n": 20,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    36,
+    37
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 17,
+  "n": 21,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 77,
+   "argmax": [
+    37
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 22,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 158,
+   "argmax": [
+    38
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 23,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 243,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 24,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 332,
+   "argmax": [
+    40
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 25,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 425,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 26,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 522,
+   "argmax": [
+    41,
+    42
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 27,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 712,
+   "argmax": [
+    42
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 28,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 910,
+   "argmax": [
+    43
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 29,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1116,
+   "argmax": [
+    44
+   ]
+  }
+ },
+ {
+  "m": 17,
+  "n": 30,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1330,
+   "argmax": [
+    45
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 18,
+  "counting_UB": 74,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    36
+   ],
+   "srg": [
+    73,
+    36,
+    17,
+    18
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 18,
+  "n": 19,
+  "counting_UB": 76,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    37
+   ],
+   "srg": [
+    75,
+    37,
+    17,
+    19
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 75
+ },
+ {
+  "m": 18,
+  "n": 20,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    38
+   ],
+   "srg": [
+    77,
+    38,
+    17,
+    20
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=418/9, g=266/9"
+  },
+  "improved_UB": 77
+ },
+ {
+  "m": 18,
+  "n": 21,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    38,
+    39
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 18,
+  "n": 22,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 81,
+   "argmax": [
+    39
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 23,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 166,
+   "argmax": [
+    40
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 24,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 255,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 25,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 348,
+   "argmax": [
+    42
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 26,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 445,
+   "argmax": [
+    43
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 27,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 546,
+   "argmax": [
+    43,
+    44
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 28,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 744,
+   "argmax": [
+    44
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 29,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 950,
+   "argmax": [
+    45
+   ]
+  }
+ },
+ {
+  "m": 18,
+  "n": 30,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 1164,
+   "argmax": [
+    46
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 19,
+  "counting_UB": 78,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    38
+   ],
+   "srg": [
+    77,
+    38,
+    18,
+    19
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 77
+ },
+ {
+  "m": 19,
+  "n": 20,
+  "counting_UB": 80,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    39
+   ],
+   "srg": [
+    79,
+    39,
+    18,
+    20
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 79
+ },
+ {
+  "m": 19,
+  "n": 21,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    40
+   ],
+   "srg": [
+    81,
+    40,
+    18,
+    21
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 81
+ },
+ {
+  "m": 19,
+  "n": 22,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    40,
+    41
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 19,
+  "n": 23,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 85,
+   "argmax": [
+    41
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 24,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 174,
+   "argmax": [
+    42
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 25,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 267,
+   "argmax": [
+    43
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 26,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 364,
+   "argmax": [
+    44
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 27,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 465,
+   "argmax": [
+    45
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 28,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 570,
+   "argmax": [
+    45,
+    46
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 29,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 776,
+   "argmax": [
+    46
+   ]
+  }
+ },
+ {
+  "m": 19,
+  "n": 30,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 990,
+   "argmax": [
+    47
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 20,
+  "counting_UB": 82,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    40
+   ],
+   "srg": [
+    81,
+    40,
+    19,
+    20
+   ],
+   "srg_feasible": true,
+   "why": "eigenvalues 4,-5 multiplicities 40,40"
+  }
+ },
+ {
+  "m": 20,
+  "n": 21,
+  "counting_UB": 84,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    41
+   ],
+   "srg": [
+    83,
+    41,
+    19,
+    21
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 83
+ },
+ {
+  "m": 20,
+  "n": 22,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    42
+   ],
+   "srg": [
+    85,
+    42,
+    19,
+    22
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 85
+ },
+ {
+  "m": 20,
+  "n": 23,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    42,
+    43
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 20,
+  "n": 24,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 89,
+   "argmax": [
+    43
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 25,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 182,
+   "argmax": [
+    44
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 26,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 279,
+   "argmax": [
+    45
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 27,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 380,
+   "argmax": [
+    46
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 28,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 485,
+   "argmax": [
+    47
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 29,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 594,
+   "argmax": [
+    47,
+    48
+   ]
+  }
+ },
+ {
+  "m": 20,
+  "n": 30,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 808,
+   "argmax": [
+    48
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 21,
+  "counting_UB": 86,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    42
+   ],
+   "srg": [
+    85,
+    42,
+    20,
+    21
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 21,
+  "n": 22,
+  "counting_UB": 88,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    43
+   ],
+   "srg": [
+    87,
+    43,
+    20,
+    22
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 87
+ },
+ {
+  "m": 21,
+  "n": 23,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    44
+   ],
+   "srg": [
+    89,
+    44,
+    20,
+    23
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 89
+ },
+ {
+  "m": 21,
+  "n": 24,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    44,
+    45
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 21,
+  "n": 25,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 93,
+   "argmax": [
+    45
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 26,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 190,
+   "argmax": [
+    46
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 27,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 291,
+   "argmax": [
+    47
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 28,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 396,
+   "argmax": [
+    48
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 29,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 505,
+   "argmax": [
+    49
+   ]
+  }
+ },
+ {
+  "m": 21,
+  "n": 30,
+  "counting_UB": 104,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 618,
+   "argmax": [
+    49,
+    50
+   ]
+  }
+ },
+ {
+  "m": 22,
+  "n": 22,
+  "counting_UB": 90,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    44
+   ],
+   "srg": [
+    89,
+    44,
+    21,
+    22
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 22,
+  "n": 23,
+  "counting_UB": 92,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    45
+   ],
+   "srg": [
+    91,
+    45,
+    21,
+    23
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 91
+ },
+ {
+  "m": 22,
+  "n": 24,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    46
+   ],
+   "srg": [
+    93,
+    46,
+    21,
+    24
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 93
+ },
+ {
+  "m": 22,
+  "n": 25,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    46,
+    47
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 22,
+  "n": 26,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 97,
+   "argmax": [
+    47
+   ]
+  }
+ },
+ {
+  "m": 22,
+  "n": 27,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 198,
+   "argmax": [
+    48
+   ]
+  }
+ },
+ {
+  "m": 22,
+  "n": 28,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 303,
+   "argmax": [
+    49
+   ]
+  }
+ },
+ {
+  "m": 22,
+  "n": 29,
+  "counting_UB": 104,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 412,
+   "argmax": [
+    50
+   ]
+  }
+ },
+ {
+  "m": 22,
+  "n": 30,
+  "counting_UB": 106,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 525,
+   "argmax": [
+    51
+   ]
+  }
+ },
+ {
+  "m": 23,
+  "n": 23,
+  "counting_UB": 94,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    46
+   ],
+   "srg": [
+    93,
+    46,
+    22,
+    23
+   ],
+   "srg_feasible": false,
+   "why": "conference parameters but v not a sum of two squares"
+  },
+  "improved_UB": 93
+ },
+ {
+  "m": 23,
+  "n": 24,
+  "counting_UB": 96,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    47
+   ],
+   "srg": [
+    95,
+    47,
+    22,
+    24
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 95
+ },
+ {
+  "m": 23,
+  "n": 25,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    48
+   ],
+   "srg": [
+    97,
+    48,
+    22,
+    25
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 97
+ },
+ {
+  "m": 23,
+  "n": 26,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    48,
+    49
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 23,
+  "n": 27,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 101,
+   "argmax": [
+    49
+   ]
+  }
+ },
+ {
+  "m": 23,
+  "n": 28,
+  "counting_UB": 104,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 206,
+   "argmax": [
+    50
+   ]
+  }
+ },
+ {
+  "m": 23,
+  "n": 29,
+  "counting_UB": 106,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 315,
+   "argmax": [
+    51
+   ]
+  }
+ },
+ {
+  "m": 23,
+  "n": 30,
+  "counting_UB": 108,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 428,
+   "argmax": [
+    52
+   ]
+  }
+ },
+ {
+  "m": 24,
+  "n": 24,
+  "counting_UB": 98,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    48
+   ],
+   "srg": [
+    97,
+    48,
+    23,
+    24
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 24,
+  "n": 25,
+  "counting_UB": 100,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    49
+   ],
+   "srg": [
+    99,
+    49,
+    23,
+    25
+   ],
+   "srg_feasible": false,
+   "why": "non-integral multiplicities f=539/10, g=441/10"
+  },
+  "improved_UB": 99
+ },
+ {
+  "m": 24,
+  "n": 26,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    50
+   ],
+   "srg": [
+    101,
+    50,
+    23,
+    26
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 101
+ },
+ {
+  "m": 24,
+  "n": 27,
+  "counting_UB": 104,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    50,
+    51
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 24,
+  "n": 28,
+  "counting_UB": 106,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 105,
+   "argmax": [
+    51
+   ]
+  }
+ },
+ {
+  "m": 24,
+  "n": 29,
+  "counting_UB": 108,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 214,
+   "argmax": [
+    52
+   ]
+  }
+ },
+ {
+  "m": 24,
+  "n": 30,
+  "counting_UB": 110,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 327,
+   "argmax": [
+    53
+   ]
+  }
+ },
+ {
+  "m": 25,
+  "n": 25,
+  "counting_UB": 102,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    50
+   ],
+   "srg": [
+    101,
+    50,
+    24,
+    25
+   ],
+   "srg_feasible": true,
+   "why": "conference graph parameters"
+  }
+ },
+ {
+  "m": 25,
+  "n": 26,
+  "counting_UB": 104,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    51
+   ],
+   "srg": [
+    103,
+    51,
+    24,
+    26
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 103
+ },
+ {
+  "m": 25,
+  "n": 27,
+  "counting_UB": 106,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    52
+   ],
+   "srg": [
+    105,
+    52,
+    24,
+    27
+   ],
+   "srg_feasible": false,
+   "why": "irrational eigenvalues but not conference parameters"
+  },
+  "improved_UB": 105
+ },
+ {
+  "m": 25,
+  "n": 28,
+  "counting_UB": 108,
+  "at_UB_minus_1": {
+   "status": "EQUALITY",
+   "slack": 0,
+   "argmax": [
+    52,
+    53
+   ],
+   "srg": null,
+   "srg_feasible": null,
+   "why": "degree tie"
+  }
+ },
+ {
+  "m": 25,
+  "n": 29,
+  "counting_UB": 110,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 109,
+   "argmax": [
+    53
+   ]
+  }
+ },
+ {
+  "m": 25,
+  "n": 30,
+  "counting_UB": 112,
+  "at_UB_minus_1": {
+   "status": "slack",
+   "slack": 222,
+   "argmax": [
+    54
+   ]
+  }
+ }
+]

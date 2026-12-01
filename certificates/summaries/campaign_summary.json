@@ -1,0 +1,228 @@
+{
+  "bootstrapped_entries": 182,
+  "standalone_lp_bounds": [
+    {
+      "s": 3,
+      "t": 6,
+      "standalone_lp_ub": 19,
+      "lb_n": 18,
+      "e_r_min": 43,
+      "e_r_max": 45
+    },
+    {
+      "s": 3,
+      "t": 7,
+      "standalone_lp_ub": 25,
+      "lb_n": 23,
+      "e_r_min": 62,
+      "e_r_max": 69
+    },
+    {
+      "s": 3,
+      "t": 8,
+      "standalone_lp_ub": 31,
+      "lb_n": 28,
+      "e_r_min": 86,
+      "e_r_max": 98
+    },
+    {
+      "s": 3,
+      "t": 9,
+      "standalone_lp_ub": 37,
+      "lb_n": 36,
+      "e_r_min": 144,
+      "e_r_max": 144
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "standalone_lp_ub": 45,
+      "lb_n": 40,
+      "e_r_min": 148,
+      "e_r_max": 180
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "standalone_lp_ub": 52,
+      "lb_n": 47,
+      "e_r_min": 191,
+      "e_r_max": 235
+    },
+    {
+      "s": 4,
+      "t": 5,
+      "standalone_lp_ub": 30,
+      "lb_n": 25,
+      "e_r_min": 106,
+      "e_r_max": 162
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "standalone_lp_ub": null,
+      "lb_n": 36,
+      "e_r_min": 198,
+      "e_r_max": 306
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "standalone_lp_ub": null,
+      "lb_n": 43,
+      "e_r_min": 387,
+      "e_r_max": 516
+    }
+  ],
+  "cegar_sat": [
+    {
+      "s": 5,
+      "t": 5,
+      "b": 2,
+      "m": 21,
+      "n": 42,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 3226,
+      "elapsed_s": 15.030997099995147
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 4,
+      "m": 10,
+      "n": 40,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 2344,
+      "elapsed_s": 10.006143500009784
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 3,
+      "m": 12,
+      "n": 36,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 1090,
+      "elapsed_s": 12.013160000002244
+    }
+  ],
+  "parallel_frontier": [
+    {
+      "s": 3,
+      "t": 10,
+      "n": 39,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 5,
+      "min_red": 0,
+      "min_blue": 5,
+      "mode": "near_repair",
+      "steps_taken": 61,
+      "elapsed_s": 14.244319599994924
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "n": 40,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 108,
+      "min_red": 0,
+      "min_blue": 108,
+      "mode": "near_repair",
+      "steps_taken": 37,
+      "elapsed_s": 15.23582410000381
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "n": 46,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 43,
+      "min_red": 0,
+      "min_blue": 43,
+      "mode": "seed_ext",
+      "steps_taken": 12,
+      "elapsed_s": 26.89087999999174
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "n": 47,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 605,
+      "min_red": 0,
+      "min_blue": 605,
+      "mode": "near_repair",
+      "steps_taken": 8,
+      "elapsed_s": 14.701027699979022
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 34,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 7,
+      "min_red": 2,
+      "min_blue": 5,
+      "mode": "near_repair",
+      "steps_taken": 2159,
+      "elapsed_s": 13.778717999986839
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 35,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 26,
+      "min_red": 22,
+      "min_blue": 4,
+      "mode": "near_repair",
+      "steps_taken": 1774,
+      "elapsed_s": 14.083726699987892
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 36,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 38,
+      "min_red": 33,
+      "min_blue": 5,
+      "mode": "near_repair",
+      "steps_taken": 1708,
+      "elapsed_s": 13.69646120001562
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "n": 42,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 6,
+      "min_red": 0,
+      "min_blue": 6,
+      "mode": "seed_ext",
+      "steps_taken": 1428,
+      "elapsed_s": 13.750975900009507
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "n": 43,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 2,
+      "min_red": 0,
+      "min_blue": 2,
+      "mode": "poly_release_1x43",
+      "steps_taken": 1890,
+      "elapsed_s": 14.742534500022884
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "upper_bounds": [
+    {
+      "s": 3,
+      "t": 3,
+      "n": 6,
+      "engine": "degree_lp",
+      "proved_ub": 6,
+      "feasible": false,
+      "elapsed_s": 6.399990525096655e-06,
+      "summary": "Immediate neighborhood bound: d_lo=3 > d_hi=2"
+    },
+    {
+      "s": 3,
+      "t": 4,
+      "n": 9,
+      "engine": "degree_lp",
+      "proved_ub": 9,
+      "feasible": false,
+      "elapsed_s": 0.01335520000429824,
+      "summary": "Exact Z3 integer polytope UNSAT on [3, 3] => R(3,4) <= 9"
+    },
+    {
+      "s": 3,
+      "t": 5,
+      "n": 14,
+      "engine": "degree_lp",
+      "proved_ub": 14,
+      "feasible": false,
+      "elapsed_s": 1.2300006346777081e-05,
+      "summary": "Immediate neighborhood bound: d_lo=5 > d_hi=4"
+    },
+    {
+      "s": 4,
+      "t": 4,
+      "n": 18,
+      "engine": "degree_lp",
+      "proved_ub": 18,
+      "feasible": false,
+      "elapsed_s": 3.4999975468963385e-06,
+      "summary": "Immediate neighborhood bound: d_lo=9 > d_hi=8"
+    },
+    {
+      "s": 3,
+      "t": 6,
+      "n": 18,
+      "engine": "gluing",
+      "proved_ub": 18,
+      "counts": {
+        "(3,4,7)": 9,
+        "(3,4,8)": 3,
+        "(3,5,13)": 1,
+        "(3,5,12)_d>=3": 12,
+        "(3,5,12)_e=20": 1,
+        "(3,6,18)_d0=4": 0,
+        "(3,6,18)_d0=5": 0
+      },
+      "elapsed_s": 0.5199898999999277
+    }
+  ],
+  "lower_bounds": [
+    {
+      "s": 3,
+      "t": 3,
+      "n": 5,
+      "proved_lb": 6,
+      "method": "cegar_sat_1x5",
+      "verified": true,
+      "file": "results/witnesses/R_3_3_n5.json"
+    },
+    {
+      "s": 3,
+      "t": 4,
+      "n": 8,
+      "proved_lb": 9,
+      "method": "cegar_sat_1x8",
+      "verified": true,
+      "file": "results/witnesses/R_3_4_n8.json"
+    },
+    {
+      "s": 3,
+      "t": 5,
+      "n": 13,
+      "proved_lb": 14,
+      "method": "cegar_sat_1x13",
+      "verified": true,
+      "file": "results/witnesses/R_3_5_n13.json"
+    },
+    {
+      "s": 3,
+      "t": 6,
+      "n": 17,
+      "proved_lb": 18,
+      "method": "gluing_catalog",
+      "verified": true,
+      "file": "results/witnesses/R_3_6_n17.json"
+    },
+    {
+      "s": 4,
+      "t": 4,
+      "n": 17,
+      "proved_lb": 18,
+      "method": "cegar_sat_1x17",
+      "verified": true,
+      "file": "results/witnesses/R_4_4_n17.json"
+    },
+    {
+      "s": 3,
+      "t": 7,
+      "n": 22,
+      "proved_lb": 23,
+      "method": "cegar_sat_2x11",
+      "verified": true,
+      "file": "results/witnesses/R_3_7_n22.json"
+    },
+    {
+      "s": 4,
+      "t": 5,
+      "n": 24,
+      "proved_lb": 25,
+      "method": "cegar_sat_1x24",
+      "verified": true,
+      "file": "results/witnesses/R_4_5_n24.json"
+    },
+    {
+      "s": 3,
+      "t": 9,
+      "n": 35,
+      "proved_lb": 36,
+      "method": "cegar_sat_1x35",
+      "verified": true,
+      "file": "results/witnesses/R_3_9_n35.json"
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "n": 45,
+      "proved_lb": 46,
+      "method": "cegar_sat_1x45",
+      "verified": true,
+      "file": "results/witnesses/R_3_11_n45.json"
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "n": 41,
+      "proved_lb": 42,
+      "method": "cegar_sat_1x41",
+      "verified": true,
+      "file": "results/witnesses/R_5_5_n41.json"
+    }
+  ]
+}

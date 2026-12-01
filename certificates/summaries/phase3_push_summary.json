@@ -1,0 +1,507 @@
+{
+  "bootstrapped_entries": 182,
+  "projected_harvests": [
+    {
+      "source_file": "near_R_3_10_n39.json",
+      "s": 3,
+      "t": 10,
+      "from_n": 39,
+      "to_n": 38,
+      "total_projections": 1,
+      "non_isomorphic_classes": 1,
+      "drop_sets": [
+        [
+          38
+        ]
+      ]
+    },
+    {
+      "source_file": "near_R_3_10_n40.json",
+      "s": 3,
+      "t": 10,
+      "from_n": 40,
+      "to_n": 38,
+      "total_projections": 1,
+      "non_isomorphic_classes": 1,
+      "drop_sets": [
+        [
+          38,
+          39
+        ]
+      ]
+    },
+    {
+      "source_file": "near_R_3_11_n46.json",
+      "s": 3,
+      "t": 11,
+      "from_n": 46,
+      "to_n": 45,
+      "total_projections": 1,
+      "non_isomorphic_classes": 1,
+      "drop_sets": [
+        [
+          45
+        ]
+      ]
+    },
+    {
+      "source_file": "near_R_5_5_n43.json",
+      "s": 5,
+      "t": 5,
+      "from_n": 43,
+      "to_n": 42,
+      "total_projections": 4,
+      "non_isomorphic_classes": 2,
+      "drop_sets": [
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          14
+        ],
+        [
+          15
+        ]
+      ]
+    }
+  ],
+  "cegar_suite": [
+    {
+      "s": 3,
+      "t": 10,
+      "b": 1,
+      "m": 39,
+      "n": 39,
+      "status": "UNSAT",
+      "iterations": 119,
+      "clauses_added": 747,
+      "elapsed_s": 0.6725240999949165,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 1,
+      "m": 40,
+      "n": 40,
+      "status": "UNSAT",
+      "iterations": 117,
+      "clauses_added": 768,
+      "elapsed_s": 0.7411843000154477,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 2,
+      "m": 20,
+      "n": 40,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 1252,
+      "clauses_added": 26099,
+      "elapsed_s": 20.002573999983724,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 4,
+      "m": 10,
+      "n": 40,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 977,
+      "clauses_added": 32806,
+      "elapsed_s": 20.02691259997664,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 5,
+      "m": 8,
+      "n": 40,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 1598,
+      "clauses_added": 53716,
+      "elapsed_s": 20.00137270000414,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "b": 1,
+      "m": 41,
+      "n": 41,
+      "status": "UNSAT",
+      "iterations": 106,
+      "clauses_added": 723,
+      "elapsed_s": 0.5870129000104498,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "b": 1,
+      "m": 46,
+      "n": 46,
+      "status": "UNSAT",
+      "iterations": 230,
+      "clauses_added": 1238,
+      "elapsed_s": 2.293144299997948,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "b": 1,
+      "m": 47,
+      "n": 47,
+      "status": "UNSAT",
+      "iterations": 237,
+      "clauses_added": 1468,
+      "elapsed_s": 1.5704245000088122,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "b": 1,
+      "m": 48,
+      "n": 48,
+      "status": "UNSAT",
+      "iterations": 187,
+      "clauses_added": 1291,
+      "elapsed_s": 0.4456071999738924,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "b": 2,
+      "m": 24,
+      "n": 48,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 1414,
+      "clauses_added": 42110,
+      "elapsed_s": 20.000160299998242,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "b": 1,
+      "m": 51,
+      "n": 51,
+      "status": "UNSAT",
+      "iterations": 385,
+      "clauses_added": 2379,
+      "elapsed_s": 2.732159100007266,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "b": 1,
+      "m": 52,
+      "n": 52,
+      "status": "UNSAT",
+      "iterations": 423,
+      "clauses_added": 2538,
+      "elapsed_s": 4.002818300010404,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "b": 2,
+      "m": 26,
+      "n": 52,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 1451,
+      "clauses_added": 42535,
+      "elapsed_s": 20.013267600006657,
+      "verified": false
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "b": 1,
+      "m": 53,
+      "n": 53,
+      "status": "UNSAT",
+      "iterations": 516,
+      "clauses_added": 3359,
+      "elapsed_s": 1.2294563999748789,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 1,
+      "m": 34,
+      "n": 34,
+      "status": "UNSAT",
+      "iterations": 42,
+      "clauses_added": 1107,
+      "elapsed_s": 0.2268684999726247,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 1,
+      "m": 35,
+      "n": 35,
+      "status": "UNSAT",
+      "iterations": 67,
+      "clauses_added": 1279,
+      "elapsed_s": 0.1209915999788791,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 1,
+      "m": 36,
+      "n": 36,
+      "status": "UNSAT",
+      "iterations": 43,
+      "clauses_added": 1372,
+      "elapsed_s": 0.31004789998405613,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 2,
+      "m": 18,
+      "n": 36,
+      "status": "UNSAT",
+      "iterations": 408,
+      "clauses_added": 10487,
+      "elapsed_s": 3.1738596000068355,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 3,
+      "m": 12,
+      "n": 36,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 746,
+      "clauses_added": 21972,
+      "elapsed_s": 20.106313299998874,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 4,
+      "m": 9,
+      "n": 36,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 764,
+      "clauses_added": 27474,
+      "elapsed_s": 20.0046087000228,
+      "verified": false
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "b": 1,
+      "m": 37,
+      "n": 37,
+      "status": "UNSAT",
+      "iterations": 53,
+      "clauses_added": 1462,
+      "elapsed_s": 0.3336850999912713,
+      "verified": false
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "b": 1,
+      "m": 42,
+      "n": 42,
+      "status": "UNSAT",
+      "iterations": 283,
+      "clauses_added": 1656,
+      "elapsed_s": 2.2951761000149418,
+      "verified": false
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "b": 2,
+      "m": 21,
+      "n": 42,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 3014,
+      "clauses_added": 21203,
+      "elapsed_s": 20.014984399982495,
+      "verified": false
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "b": 3,
+      "m": 14,
+      "n": 42,
+      "status": "BUDGET_EXCEEDED",
+      "iterations": 3775,
+      "clauses_added": 33198,
+      "elapsed_s": 20.00162250001449,
+      "verified": false
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "b": 1,
+      "m": 43,
+      "n": 43,
+      "status": "UNSAT",
+      "iterations": 326,
+      "clauses_added": 2184,
+      "elapsed_s": 2.7211788999848068,
+      "verified": false
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "b": 1,
+      "m": 44,
+      "n": 44,
+      "status": "UNSAT",
+      "iterations": 425,
+      "clauses_added": 2592,
+      "elapsed_s": 3.6173487000050955,
+      "verified": false
+    }
+  ],
+  "push_frontier": [
+    {
+      "s": 3,
+      "t": 10,
+      "n": 39,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 2,
+      "min_red": 0,
+      "min_blue": 2,
+      "mode": "near_swap",
+      "elapsed_s": 17.851809899992077
+    },
+    {
+      "s": 3,
+      "t": 10,
+      "n": 40,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 10,
+      "min_red": 10,
+      "min_blue": 0,
+      "mode": "near_relax",
+      "elapsed_s": 17.721275300020352
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "n": 46,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 8,
+      "min_red": 8,
+      "min_blue": 0,
+      "mode": "seed_ext_relax",
+      "elapsed_s": 18.34792619998916
+    },
+    {
+      "s": 3,
+      "t": 11,
+      "n": 47,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 19,
+      "min_red": 19,
+      "min_blue": 0,
+      "mode": "near_relax",
+      "elapsed_s": 19.846636500005843
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "n": 52,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 38,
+      "min_red": 25,
+      "min_blue": 13,
+      "mode": "overshoot_drop_53",
+      "elapsed_s": 20.627574600017397
+    },
+    {
+      "s": 3,
+      "t": 12,
+      "n": 53,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 52,
+      "min_red": 38,
+      "min_blue": 14,
+      "mode": "poly_relax_1x53",
+      "elapsed_s": 111.0199345999863
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 34,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 7,
+      "min_red": 2,
+      "min_blue": 5,
+      "mode": "near_relax",
+      "elapsed_s": 48.14654069999233
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 35,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 24,
+      "min_red": 20,
+      "min_blue": 4,
+      "mode": "near_relax",
+      "elapsed_s": 21.698864900012268
+    },
+    {
+      "s": 4,
+      "t": 6,
+      "n": 36,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 38,
+      "min_red": 33,
+      "min_blue": 5,
+      "mode": "near_relax",
+      "elapsed_s": 21.06497649999801
+    },
+    {
+      "s": 5,
+      "t": 5,
+      "n": 43,
+      "solved": false,
+      "verified": false,
+      "min_conflicts": 2,
+      "min_red": 0,
+      "min_blue": 2,
+      "mode": "near_relax",
+      "elapsed_s": 46.94985410000663
+    }
+  ]
+}
