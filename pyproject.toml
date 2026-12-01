@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ramsey-bounds-repo"
-version = "1.0.1"
+version = "1.0.2"
 description = "Machine-checked Lean 4 proofs, verified certificates, and GPU PTX / SAT solvers for new exact book Ramsey numbers and small classical Ramsey bounds"
 readme = "README.md"
 requires-python = ">=3.11"

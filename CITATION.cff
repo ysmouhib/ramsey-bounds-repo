@@ -8,8 +8,8 @@ authors:
     affiliation: "Independent Researcher"
     email: "ysmouhib@gmail.com"
 repository-code: "https://github.com/ysmouhib/ramsey-bounds-repo"
-version: "1.0.1"
-date-released: "2026-12-01"
+version: "1.0.2"
+date-released: "2026-12-02"
 license: MIT
 keywords:
   - Ramsey theory

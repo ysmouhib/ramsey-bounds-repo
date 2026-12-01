@@ -22,6 +22,8 @@ from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 
+from ramsey_lab.gpu_ptx import load_cuda_driver
+
 V_STRIDE = 160
 B2_STRIDE = 320
 P_STRIDE = 80
@@ -542,7 +544,7 @@ class GpuBwlsEngine:
         self.P = P
         self.W = num_walkers
 
-        self.cuda = ctypes.WinDLL("nvcuda.dll")
+        self.cuda = load_cuda_driver()
         if self.cuda.cuInit(0) != 0:
             raise RuntimeError("cuInit failed")
         self.dev = ctypes.c_int(0)

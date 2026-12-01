@@ -1,5 +1,5 @@
 {
-  "title": "ramsey-bounds-repo: Pure-Kernel Lean 4 Proofs and Verified Certificates for Book, Diagonal, and Nearly Classical Ramsey Bounds (v1.0.1)",
+  "title": "ramsey-bounds-repo: Pure-Kernel Lean 4 Proofs and Verified Certificates for Book, Diagonal, and Nearly Classical Ramsey Bounds (v1.0.2)",
   "upload_type": "software",
   "description": "<p>Machine-checked pure-kernel <strong>Lean 4.35.0</strong> formalizations (10 modules, 22 exported theorems, zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>), 27 independently verified JSON witness certificates (dual bitmask + CaDiCaL SAT + zero-shared-code exact auditing), and search tooling for book Ramsey numbers, classical diagonal Ramsey lower bounds, and nearly classical <code>R(K_4 - e, K_t)</code> bounds.</p><ul><li><strong>Exact Book Ramsey Numbers:</strong> <code>R(B_20, B_22) = 85</code>, <code>R(B_21, B_23) = 89</code>, <code>R(B_22, B_24) = 93</code>, and <code>R(B_11, B_11) = 46</code> (verified in Lean 4 kernel + 3-way Python audit).</li><li><strong>Diagonal &amp; Nearly Classical Lower Bounds:</strong> Pure-kernel formalizations from <code>R(3,3) = 6</code>, <code>R(4,4) &ge; 18</code>, <code>R(5,5) &ge; 43</code> (two non-isomorphic 42-vertex graphs), and Paley/Mathon <code>R(6,6) &ge; 102</code> .. <code>R(9,9) &ge; 565</code>, plus <code>R(K_4 - e, K_8) &ge; 36</code>.</li><li><strong>Seidel Switching &amp; Godsil–McKay Theory:</strong> Constructive Lean 4 proofs of triangle-parity invariance, Taylor double-cover antipodal swap isomorphisms, and F<sub>2</sub> Paley GM obstructions.</li></ul>",
   "creators": [
@@ -19,6 +19,6 @@
     "Lean 4",
     "formal verification"
   ],
-  "version": "1.0.1",
-  "publication_date": "2026-12-01"
+  "version": "1.0.2",
+  "publication_date": "2026-12-02"
 }

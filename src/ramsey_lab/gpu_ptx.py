@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import ctypes
+import os
 import random
 import time
 from dataclasses import dataclass
@@ -17,17 +18,24 @@ from ramsey_lab.lower_bounds.projection import project_witness_by_deletion
 from ramsey_lab.verifier import verify_witness
 
 
+def load_cuda_driver() -> ctypes.CDLL:
+    """Load the platform CUDA driver shared library (`nvcuda.dll` on Windows, `libcuda.so.1` on Linux)."""
+    if os.name == "nt":
+        return ctypes.WinDLL("nvcuda.dll")
+    return ctypes.CDLL("libcuda.so.1")
+
+
 def gpu_is_available() -> bool:
-    """Return True if nvcuda.dll loads and exposes >=1 CUDA device."""
+    """Return True if the CUDA driver loads and exposes >=1 CUDA device."""
     try:
-        cuda = ctypes.WinDLL("nvcuda.dll")
+        cuda = load_cuda_driver()
         if cuda.cuInit(0) != 0:
             return False
         cnt = ctypes.c_int(0)
         if cuda.cuDeviceGetCount(ctypes.byref(cnt)) != 0:
             return False
         return cnt.value > 0
-    except OSError:
+    except (OSError, AttributeError):
         return False
 
 
@@ -219,7 +227,7 @@ class PtxBatchEvaluator:
         self.v_list = np.array([v for u in range(n) for v in range(u + 1, n)], dtype=np.uint32)
         self.num_edges = len(self.u_list)
 
-        self.cuda = ctypes.WinDLL("nvcuda.dll")
+        self.cuda = load_cuda_driver()
         if self.cuda.cuInit(0) != 0:
             raise RuntimeError("cuInit failed")
         self.dev = ctypes.c_int(0)
