@@ -8,6 +8,7 @@ authors:
     affiliation: "Independent Researcher"
     email: "ysmouhib@gmail.com"
 repository-code: "https://github.com/ysmouhib/ramsey-bounds-repo"
+doi: "10.5281/zenodo.24861908"
 version: "1.0.3"
 date-released: "2026-12-05"
 license: MIT
