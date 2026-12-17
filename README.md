@@ -1,24 +1,24 @@
 # Ramsey Bounds Research Repository (`ramsey-bounds-repo`)
 
-[![CI](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml/badge.svg)](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml)
+[![CI](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
 [![Certificates](https://img.shields.io/badge/certificates-27%20verified-brightgreen.svg)](scripts/verify_all.py)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861908.svg)](https://doi.org/10.5281/zenodo.24861908)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24861908-007ec6.svg)](https://doi.org/10.5281/zenodo.24861908)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Machine-checked **Pure Lean 4.35.0** formal proofs (zero Mathlib, zero `sorry`, zero `native_decide`), **27 independently verified JSON certificates**, dual-sided SAT/Z3/gluing solvers, and native **RTX 4060 CUDA PTX** search engines for small book, classical, and nearly classical Ramsey numbers.
 
 ---
 
-## Headline Breakthroughs
+## Headline Results
 
-Three **genuinely new exact off-diagonal book Ramsey numbers** immediately beyond the prior $n \le 21$ frontier for $R(B_{n-2}, B_n) = 4n - 3$ (Radziszowski DS1 Rev. #18, April 2026; Lidický et al., 2025; Dai & Lin, Oct 2026):
+Independent determination and first pure-kernel Lean 4 formalization of the three exact off-diagonal book Ramsey numbers immediately beyond the prior $n \le 21$ frontier for $R(B_{n-2}, B_n) = 4n - 3$ (Radziszowski DS1 Rev. #18, April 2026; Lidický et al., 2025; Dai & Lin, Oct 2026; see concurrent-literature note below):
 
 | Theorem | Exact Value | Witness Order | Hadamard? | Formal Lean 4 Proof | Python Verification | Status |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
-| **`R(B_20, B_22)`** | **85** | `v = 84 = 2 × 42` | **No (`42 ≡ 2 mod 4`)** | `RamseyProofs.R_B20_B22_eq_85` | 3-way LB + exact UB | **NEW EXACT** |
-| **`R(B_21, B_23)`** | **89** | `v = 88 = 2 × 44` | Yes (`44 ≡ 0 mod 4`) | `RamseyProofs.R_B21_B23_eq_89` | 3-way LB + exact UB | **NEW EXACT** |
-| **`R(B_22, B_24)`** | **93** | `v = 92 = 2 × 46` | **No (`46 ≡ 2 mod 4`)** | `RamseyProofs.R_B22_B24_eq_93` | 3-way LB + exact UB | **NEW EXACT** |
+| **`R(B_20, B_22)`** | **85** | `v = 84 = 2 × 42` | **No (`42 ≡ 2 mod 4`)** | `RamseyProofs.R_B20_B22_eq_85` | 3-way LB + exact UB | **EXACT (Lean 4)** |
+| **`R(B_21, B_23)`** | **89** | `v = 88 = 2 × 44` | Yes (`44 ≡ 0 mod 4`) | `RamseyProofs.R_B21_B23_eq_89` | 3-way LB + exact UB | **EXACT (Lean 4)** |
+| **`R(B_22, B_24)`** | **93** | `v = 92 = 2 × 46` | **No (`46 ≡ 2 mod 4`)** | `RamseyProofs.R_B22_B24_eq_93` | 3-way LB + exact UB | **EXACT (Lean 4)** |
 | `R(B_11, B_11)` | `46` | `v = 45` (`srg(45,22,10,11)`) | Mathon 1978 | `RamseyProofs.R_B11_B11_eq_46` | 3-way LB + Goodman UB | Re-verified (DS1 IXb) |
 | `R(5, 5)` | `≥ 43` | `v = 42` (2 non-iso classes) | Overshoot proj. | `RamseyProofs.R_5_5_ge_43` (+ `G42_iso1/2`) | Bitmask + CaDiCaL SAT | World-record recovery |
 | `R(6, 6)` – `R(9, 9)` | `≥ 102, 205, 282, 565` | `P(101), T(P(101)), P(281), T(P(281))` | Paley & Mathon | `R_6_6_ge_102` .. `R_9_9_ge_565` | Pure-kernel Lean 4 (`rfl`) | Full record chain (`k=3..9`) |
