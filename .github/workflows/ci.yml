@@ -61,6 +61,8 @@ jobs:
                   assert not re.search(pat, clean), f"Forbidden token {tok!r} in {p}"
           print("Static hygiene and Lean lint passed.")
           EOF
+          python -B lean/audit_lean_axioms.py --static-only
+          python -B verify_all_stdlib.py
 
   lean-and-python:
     name: Lean 4.35.0 Kernel + Certificate Audit & Pytest
@@ -77,17 +79,8 @@ jobs:
         run: |
           curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
           echo "$HOME/.elan/bin" >> $GITHUB_PATH
-      - name: Build Lean 4 proofs & verify CheckAxioms.lean
-        run: |
-          cd lean
-          lake build
-          lake env lean CheckAxioms.lean > axioms_ci.txt
-          cat axioms_ci.txt
-          if grep -qE "sorryAx|Lean\.ofReduceBool|Lean\.trustCompiler" axioms_ci.txt; then
-            echo "Forbidden axiom found in CheckAxioms output!"
-            exit 1
-          fi
-          rm -f axioms_ci.txt
+      - name: Build Lean 4 proofs & run dynamic Lean.collectAxioms audit
+        run: python -B lean/audit_lean_axioms.py
       - name: Run independent certificate verifiers
         run: |
           python scripts/verify_all.py

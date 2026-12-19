@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/ramsey-bounds-repo/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
-[![Certificates](https://img.shields.io/badge/certificates-27%20verified-brightgreen.svg)](scripts/verify_all.py)
+[![Certificates](https://img.shields.io/badge/certificates-27%20SHA--256%20verified-brightgreen.svg)](certificates/manifest.json)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24861908-007ec6.svg)](https://doi.org/10.5281/zenodo.24861908)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -53,6 +53,7 @@ ramsey-bounds-repo/
 │   ├── RamseyProofs.lean            # Root library import
 │   ├── CheckAxioms.lean             # #print axioms audit script
 │   ├── AXIOMS.txt                   # Verbatim axiom audit output
+│   ├── audit_lean_axioms.py         # Static + dynamic Lean.collectAxioms auditor
 │   └── RamseyProofs/
 │       ├── Basic.lean               # SimpleGraph, finSum, book/clique/J_4, 2-block shift invariance
 │       ├── Goodman.lean             # Exact integer Goodman identity, R(B_11,B_11)<=46, SRG forcing
@@ -64,7 +65,9 @@ ramsey-bounds-repo/
 │       ├── DiagonalWitnesses.lean   # Pure-kernel R(3,3)=6, R(4,4)>=18, R(6,6)>=102..R(9,9)>=565
 │       ├── SwitchingTheory.lean     # Seidel group action, 2-graph dominance, Taylor swaps, F2 GM obstruction
 │       └── Theorems.lean            # Top-level exact theorems
+├── verify_all_stdlib.py             # Zero-dependency Python stdlib verifier (manifest + 27 witnesses + identities)
 ├── certificates/
+│   ├── manifest.json                # SHA-256 manifest indexing all 27 witnesses & 14 Lean files (41 files)
 │   ├── books/                       # 4 exact book Ramsey JSON certificates (85, 89, 93, 46)
 │   ├── classical/                   # 17 dual-verified classical R(s,t) JSON witnesses
 │   ├── nearly_classical/            # 6 dual-verified R(K_4 - e, K_t) JSON witnesses (t = 3..8)
@@ -147,6 +150,10 @@ lake env lean CheckAxioms.lean
 
 ### 2. Independent Verification of All 27 JSON Certificates
 ```bash
+# Zero-dependency Python stdlib verifier (SHA-256 manifest + all 27 witnesses + Gaussian/switching checks, ~0.5s)
+python verify_all_stdlib.py
+
+# Extended solver/NumPy verifier
 pip install -r requirements.txt
 python scripts/verify_all.py
 ```
@@ -166,4 +173,4 @@ python docs/build_docs.py
 
 ## Citation & License
 
-Released under the [MIT License](LICENSE). Machine-readable academic citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Permanent Zenodo Concept DOI: [`10.5281/zenodo.24861908`](https://doi.org/10.5281/zenodo.24861908) (`v1.0.3`: [`10.5281/zenodo.24861909`](https://doi.org/10.5281/zenodo.24861909)).
+Released under the [MIT License](LICENSE). Machine-readable academic citation and archive metadata are provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). Permanent Zenodo Concept DOI: [`10.5281/zenodo.24861908`](https://doi.org/10.5281/zenodo.24861908).

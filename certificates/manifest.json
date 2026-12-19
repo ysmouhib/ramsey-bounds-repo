@@ -1,0 +1,178 @@
+{
+  "schema": "ramsey-bounds-manifest-v1",
+  "file_count": 43,
+  "files": {
+    "certificates/books/B11_B11_n45.json": {
+      "bytes": 3180,
+      "sha256": "99af04328337dfc90bb775bff8ab7be3f51dcd340a58940e96f6fea95eca11a4"
+    },
+    "certificates/books/R_B20_B22_eq_85.json": {
+      "bytes": 571,
+      "sha256": "4859e5ba600cb452a713c3f255f6ea655a0c90d91f4f2bd0680af6e07b20cd93"
+    },
+    "certificates/books/R_B21_B23_eq_89.json": {
+      "bytes": 589,
+      "sha256": "ff8b062af658c682164eb6ce5d88367c3306a376c1ead77e3f223de5a883a639"
+    },
+    "certificates/books/R_B22_B24_eq_93.json": {
+      "bytes": 609,
+      "sha256": "c19ac99b332ab0b2d9ffd30350b7de74775f67b084f768f509e37ccbfa201da5"
+    },
+    "certificates/classical/R_3_10_n38.json": {
+      "bytes": 6679,
+      "sha256": "1bd3e4d8afc7be4e1011347e9cb8453b324b433309b2842ff2606d07f1ec1835"
+    },
+    "certificates/classical/R_3_10_n38_iso1.json": {
+      "bytes": 6735,
+      "sha256": "263945f860787d9d089774d9ea94b32b0dd6922c994823a88315c3c9bb3f5c17"
+    },
+    "certificates/classical/R_3_11_n45.json": {
+      "bytes": 8857,
+      "sha256": "e4b74b3ab2e900868170c68af95d94e49f739c7ddb3d4fcb095abcd96a0ebd93"
+    },
+    "certificates/classical/R_3_11_n45_iso1.json": {
+      "bytes": 8913,
+      "sha256": "51fedb7ae2a2f59bc21650341e8118bd789227d169023abe78778ec0dbec8b42"
+    },
+    "certificates/classical/R_3_3_n5.json": {
+      "bytes": 499,
+      "sha256": "6150a724b5556321ac471f28a6d472131ea4164a41e49bdf99a66e9ba1396543"
+    },
+    "certificates/classical/R_3_4_n8.json": {
+      "bytes": 773,
+      "sha256": "a6bdef89453036f2b1a04000c3ddd537c69e672937926b8b0b1f384ffacb1370"
+    },
+    "certificates/classical/R_3_5_n13.json": {
+      "bytes": 1329,
+      "sha256": "ac0d078e3198a62f41d3de4ed341995bcccb38e0136b558614de9bd51925433e"
+    },
+    "certificates/classical/R_3_6_n17.json": {
+      "bytes": 1874,
+      "sha256": "d587a075bb4dbf1b9c142dc43c9e3ac5ae46f24db0c54149325f172b0c784242"
+    },
+    "certificates/classical/R_3_7_n22.json": {
+      "bytes": 2847,
+      "sha256": "e99947fe61bd515872bfe84e1b2465bb6aa721a02a157639413d990bcfac676b"
+    },
+    "certificates/classical/R_3_9_n35.json": {
+      "bytes": 5659,
+      "sha256": "a48933de367bd714449043b0dc58c0b17e41594632d77926954c1f925a007a53"
+    },
+    "certificates/classical/R_4_4_n17.json": {
+      "bytes": 2745,
+      "sha256": "66d4994581e9d5fa32a1c06247aa6adcc12c08eab11be2ebeabe679c04eab1dc"
+    },
+    "certificates/classical/R_4_5_n24.json": {
+      "bytes": 4619,
+      "sha256": "0689dd01bddcc31f3c4b450ffee4e5106711a9adee7961a1c44ee8b8d2df0730"
+    },
+    "certificates/classical/R_4_6_n33.json": {
+      "bytes": 8134,
+      "sha256": "50d2ac69587b66b0d4e3d32742b260a4c66021d84b0aafe723e9613e2f9fe92a"
+    },
+    "certificates/classical/R_5_5_n41.json": {
+      "bytes": 14500,
+      "sha256": "f092b85e91cfa571a72e804d3947796c872b5939a9813663d776173981f25f80"
+    },
+    "certificates/classical/R_5_5_n42.json": {
+      "bytes": 15300,
+      "sha256": "a7203e8a6292a8b4ceb47e870724a3f40d48f3c64db9918b459a5b4f3a92bbaf"
+    },
+    "certificates/classical/R_5_5_n42_iso1.json": {
+      "bytes": 15380,
+      "sha256": "00dcb0cc8228e5956f655fe62bb953553f443034161326389bd928013b543326"
+    },
+    "certificates/classical/R_5_5_n42_iso2.json": {
+      "bytes": 15351,
+      "sha256": "59bb6426e1002fa51f617dfa6daf94ec553de1edcc5dad91e78f090b26a44eab"
+    },
+    "certificates/nearly_classical/J4_K3_n6.json": {
+      "bytes": 560,
+      "sha256": "7d09afd79d83ff4465f50280487eb1a823beda5e3d37be03d42b02625532b821"
+    },
+    "certificates/nearly_classical/J4_K4_n10.json": {
+      "bytes": 1073,
+      "sha256": "f53de2ec1e0f727792378cba2742833c5bc153748eeee8cdb02550a47484710a"
+    },
+    "certificates/nearly_classical/J4_K5_n15.json": {
+      "bytes": 1829,
+      "sha256": "c23091cfe3c2bf29503bdb179cf0c20084fe5a92af5417ca3c2f113342057c41"
+    },
+    "certificates/nearly_classical/J4_K6_n20.json": {
+      "bytes": 2746,
+      "sha256": "4defeefc73046119108d9af152d096b47f947895dfc3308c3c3acbaaf4897e2f"
+    },
+    "certificates/nearly_classical/J4_K7_n27.json": {
+      "bytes": 4919,
+      "sha256": "fcf307ce0cf2e722c211c45f8f09f6b64fe99a5e86b6c9f97f10631218ca4b30"
+    },
+    "certificates/nearly_classical/J4_K8_n35.json": {
+      "bytes": 7446,
+      "sha256": "8b600b297f1ef6e92e25ba1696355e547f1c16176cd4c779652433d69189a934"
+    },
+    "lean/AXIOMS.txt": {
+      "bytes": 2013,
+      "sha256": "f61ad4dedb2df825753c3ddb4dc336fc630462b8ba750e7c24d4b806a2afef8e"
+    },
+    "lean/CheckAxioms.lean": {
+      "bytes": 1084,
+      "sha256": "e4d0a185df6926e2cae461ca0d6457441f9a759b9887c6669ebcfe65dfdb4061"
+    },
+    "lean/RamseyProofs.lean": {
+      "bytes": 331,
+      "sha256": "e3432f36ca16e99779b8752ea8875ff1bf1f939efcc085121ec50395b5c2d8d0"
+    },
+    "lean/RamseyProofs/Basic.lean": {
+      "bytes": 35439,
+      "sha256": "9e0c74e58c779af659d177c4f3cdfc44d15eb6e2f4e5366e3796b3dd51cf5234"
+    },
+    "lean/RamseyProofs/BitmaskVerify.lean": {
+      "bytes": 34265,
+      "sha256": "5ee8f35c785ae0801299c3873f7e58265d1aa845321c24e5b792b9af2e6b7956"
+    },
+    "lean/RamseyProofs/BookWitnesses.lean": {
+      "bytes": 39752,
+      "sha256": "61cc85594e4dbe65253029e6e29208e22010f1d5f1bca1a614ca672e70a7abc5"
+    },
+    "lean/RamseyProofs/ClassicalWitnesses.lean": {
+      "bytes": 45858,
+      "sha256": "ef05d8717b553d4217e520b5b14b7462f19c3a8025b7b2a882dbf7671037d507"
+    },
+    "lean/RamseyProofs/DiagonalTheory.lean": {
+      "bytes": 51090,
+      "sha256": "5cdecba01f065780d2b366e3c985eeeb58bc866247b1124c00add249274e53c5"
+    },
+    "lean/RamseyProofs/DiagonalWitnesses.lean": {
+      "bytes": 385253,
+      "sha256": "2041898a89e0848e5e788d5103afd6fbaedc6a5a2942045ffb207c133b6d630f"
+    },
+    "lean/RamseyProofs/Goodman.lean": {
+      "bytes": 26315,
+      "sha256": "b2f2eb94524e7861a294373bc2a6b7b4865dc30bfba7de8304fe476f0ad7481f"
+    },
+    "lean/RamseyProofs/SRGSpectral.lean": {
+      "bytes": 34821,
+      "sha256": "5693174c67a122ca589db47e397dd6b297ceef6fc894b6bf5d451393412d9c06"
+    },
+    "lean/RamseyProofs/SwitchingTheory.lean": {
+      "bytes": 35774,
+      "sha256": "0a1bff4b9bb8188e85447fb2c107287265c3f0eff775c161e74490780e5febe1"
+    },
+    "lean/RamseyProofs/Theorems.lean": {
+      "bytes": 1511,
+      "sha256": "c56ee5599c1c274567fc71af935aba12cba1bc0a3f4c28324f675a1ae38e6d1b"
+    },
+    "lean/lake-manifest.json": {
+      "bytes": 144,
+      "sha256": "ad0bc399b1969d626d8a7bd6a679c83dac38e66ce0a1b83c5d468f3f9be11576"
+    },
+    "lean/lakefile.toml": {
+      "bytes": 110,
+      "sha256": "21cbc08846a782a0c0b1f34ea786c68d815b35d5dc55c15f604a8b7cbdc6a251"
+    },
+    "lean/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    }
+  }
+}
